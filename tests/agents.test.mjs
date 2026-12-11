@@ -131,3 +131,15 @@ test('Home, Contact and About describe the same company', () => {
   assert.equal(ld('contact.html')[0].mainEntity.contactPoint.telephone, home.telephone);
   assert.deepEqual(ld('about.html')[0].mainEntity.hasCredential, home.hasCredential);
 });
+
+test('the IndexNow key file proves the site to Bing and only our own pages are sent', async () => {
+  const {indexNowKey, payload} = await import('../scripts/indexnow-submit.mjs');
+  const key = indexNowKey();
+  assert.match(key, /^[0-9a-f]{32}$/);
+  assert.equal(read(key + '.txt'), key, 'the file holds the key and nothing else');
+  const body = payload();
+  assert.equal(body.keyLocation, SITE + '/' + key + '.txt');
+  assert.ok(body.urlList.length >= 50 && body.urlList.includes(SITE + '/') && body.urlList.includes(SITE + '/llms.txt'));
+  for (const url of body.urlList) assert.ok(url.startsWith(SITE + '/'), url);
+  assert.deepEqual(payload(['https://example.com/x', SITE + '/faq']).urlList, [SITE + '/faq']);
+});
