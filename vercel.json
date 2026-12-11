@@ -7,7 +7,12 @@
     { "source": "/about-us", "destination": "/about", "permanent": true },
     { "source": "/professionals", "destination": "/referral-program", "permanent": true },
     { "source": "/core-professional-team-opportunity", "destination": "/about", "permanent": true },
-    { "source": "/bdms", "destination": "/", "permanent": true }
+    { "source": "/bdms", "destination": "/", "permanent": true },
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/Home", "destination": "/", "permanent": true },
+    { "source": "/homepage", "destination": "/", "permanent": true },
+    { "source": "/mo", "destination": "/", "permanent": true },
+    { "source": "/blog-questions-ask-before", "destination": "/blog-questions-ask-before-hire-florida-builder", "permanent": true }
   ],
   "rewrites": [
     { "source": "/(.+)\\.md", "destination": "/api/agent-markdown?path=$1" }
