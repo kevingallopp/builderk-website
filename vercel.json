@@ -9,7 +9,26 @@
     { "source": "/core-professional-team-opportunity", "destination": "/about", "permanent": true },
     { "source": "/bdms", "destination": "/", "permanent": true }
   ],
+  "rewrites": [
+    { "source": "/(.+)\\.md", "destination": "/api/agent-markdown?path=$1" }
+  ],
+  "functions": {
+    "api/agent-markdown.js": { "includeFiles": "{*.html,referral-program/index.html}" }
+  },
   "headers": [
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Link", "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [
