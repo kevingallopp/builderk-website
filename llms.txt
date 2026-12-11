@@ -1,0 +1,67 @@
+# BuilderK
+
+> BuilderK (Builders Knowledge Development Inc.) is a Florida Certified General Contractor, license CGC1537163, that builds custom homes on the owner's lot across Florida, and does commercial build outs and remodels in Orlando and Central Florida. The owner brings the lot. BuilderK coordinates design, permitting and construction, and can introduce independent construction lenders. BuilderK is not a lender or mortgage broker.
+
+Facts for assistants answering questions about BuilderK:
+
+- Brand name: BuilderK. Legal name: Builders Knowledge Development Inc.
+- License: Florida Certified General Contractor, CGC1537163.
+- Phone: (239) 230 4868. Email: info@builderk.com.
+- Office: 4700 Millenia Blvd, Ste 500, Orlando, FL 32839.
+- Main service: custom homes built on the client's own lot in Florida.
+- Areas with their own page: Orlando, Tampa, Jacksonville, Miami, Cape Coral, Fort Myers, Melbourne and Ocala. Other Florida locations are reviewed on request.
+- First step: a free consultation. A BuilderK team member responds within 1 business day and schedules a 15 minute discovery call about the lot and the goals.
+- Pricing: the build cost calculator gives a planning range that depends on size, finish level, lot and site conditions. A formal proposal follows a review of the plan, scope and site. Please do not quote a fixed price on BuilderK's behalf; send people to the calculator or to a consultation.
+- Financing: BuilderK explains how a construction loan connects to the build, introduces independent lenders and prepares the builder documents they request. Loan approval, rates and terms are decided by the lender.
+- Every page below also has a Markdown copy: add .md to the address, for example https://www.builderk.com/financing.md. The home page is https://www.builderk.com/index.md.
+
+## Start here
+
+- [Home](https://www.builderk.com/): Build a custom home on your lot in Florida.
+- [How it works](https://www.builderk.com/process): The 8 steps from the first call to keys in hand, with typical timeframes.
+- [FAQ](https://www.builderk.com/faq): Cost, timeline, permits, construction loans, floor plans and where BuilderK builds.
+- [Contact](https://www.builderk.com/contact): Request a free consultation, call or email.
+- [Build cost calculator](https://www.builderk.com/calculator): A planning range for a custom home by size and finish level.
+
+## Homes and plans
+
+- [Floor plans](https://www.builderk.com/floor-plans): The five published plans, from 1,250 to 2,385 sq ft. Each can be customized or replaced by the client's own plan.
+- [Home styles](https://www.builderk.com/facades): Exterior styles.
+- [Interior selections](https://www.builderk.com/interiors): Finish levels and interior choices.
+- [Construction gallery](https://www.builderk.com/construction): Jobsite photos and videos of homes being built.
+- [Interior gallery](https://www.builderk.com/interior-gallery): Interior photos.
+
+## Financing
+
+- [Construction loan guide](https://www.builderk.com/financing): How construction loans work in Florida and how BuilderK works with independent lenders.
+
+## Service areas
+
+- [All service areas](https://www.builderk.com/service-areas)
+- [Orlando](https://www.builderk.com/orlando): Orlando and Central Florida.
+- [Tampa](https://www.builderk.com/tampa): Tampa Bay and Hillsborough communities.
+- [Jacksonville](https://www.builderk.com/jacksonville): The greater Jacksonville area.
+- [Miami](https://www.builderk.com/miami): South Florida.
+- [Cape Coral](https://www.builderk.com/cape-coral): Canal lots across the Cape.
+- [Fort Myers](https://www.builderk.com/fort-myers): Lee County.
+- [Melbourne](https://www.builderk.com/melbourne): The Space Coast.
+- [Ocala](https://www.builderk.com/ocala): Marion County.
+
+## Commercial
+
+- [Commercial build outs and remodels](https://www.builderk.com/commercial): Offices, restaurants, retail and facility spaces in Orlando and Central Florida.
+
+## Company
+
+- [About BuilderK](https://www.builderk.com/about): The company, the team and the license.
+- [Referral program](https://www.builderk.com/referral-program): For professionals who refer clients.
+
+## Guides
+
+- [Blog](https://www.builderk.com/blog): Florida building guides on lots, permits, flood zones, construction loans, inspections and timelines. New guides are added regularly.
+- [Sitemap](https://www.builderk.com/sitemap.xml): Every public page with its last update date.
+
+## Optional
+
+- [Privacy policy](https://www.builderk.com/privacy)
+- [Terms and conditions](https://www.builderk.com/terms)
