@@ -151,8 +151,21 @@ test('old addresses Google still visits are sent to a live page', () => {
   assert.equal(to('/blog-questions-ask-before'), '/blog-questions-ask-before-hire-florida-builder');
   for (const rule of redirects) {
     assert.equal(rule.permanent, true, rule.source);
+    if (rule.has) continue;
     const page = rule.destination === '/' ? 'index' : rule.destination.slice(1);
     assert.ok(pageExists(page), 'redirect target exists: ' + rule.destination);
     assert.ok(!pageExists(rule.source.slice(1)), 'a redirect never hides a real page: ' + rule.source);
   }
+});
+
+test('the default Vercel address sends every page to www.builderk.com', () => {
+  const {redirects} = JSON.parse(read('vercel.json'));
+  const hostRules = redirects.filter(rule => rule.has);
+  assert.equal(hostRules.length, 1);
+  const [rule] = hostRules;
+  assert.deepEqual(rule.has, [{type: 'host', value: 'builderk-website.vercel.app'}]);
+  assert.equal(rule.source, '/:path*');
+  assert.equal(rule.destination, 'https://www.builderk.com/:path*');
+  assert.equal(rule.permanent, true);
+  assert.equal(redirects[0], rule, 'the host rule runs before the page redirects');
 });
