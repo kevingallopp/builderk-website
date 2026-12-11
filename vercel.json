@@ -2,6 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "builderk-website.vercel.app" }], "destination": "https://www.builderk.com/", "permanent": true },
     { "source": "/:path*", "has": [{ "type": "host", "value": "builderk-website.vercel.app" }], "destination": "https://www.builderk.com/:path*", "permanent": true },
     { "source": "/privacy-policy", "destination": "/privacy", "permanent": true },
     { "source": "/resources", "destination": "/blog", "permanent": true },

@@ -160,12 +160,11 @@ test('old addresses Google still visits are sent to a live page', () => {
 
 test('the default Vercel address sends every page to www.builderk.com', () => {
   const {redirects} = JSON.parse(read('vercel.json'));
+  const host = [{type: 'host', value: 'builderk-website.vercel.app'}];
   const hostRules = redirects.filter(rule => rule.has);
-  assert.equal(hostRules.length, 1);
-  const [rule] = hostRules;
-  assert.deepEqual(rule.has, [{type: 'host', value: 'builderk-website.vercel.app'}]);
-  assert.equal(rule.source, '/:path*');
-  assert.equal(rule.destination, 'https://www.builderk.com/:path*');
-  assert.equal(rule.permanent, true);
-  assert.equal(redirects[0], rule, 'the host rule runs before the page redirects');
+  assert.deepEqual(hostRules, [
+    {source: '/', has: host, destination: 'https://www.builderk.com/', permanent: true},
+    {source: '/:path*', has: host, destination: 'https://www.builderk.com/:path*', permanent: true}
+  ]);
+  assert.deepEqual(redirects.slice(0, 2), hostRules, 'the host rules run before the page redirects');
 });
