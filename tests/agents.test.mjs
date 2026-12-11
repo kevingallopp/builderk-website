@@ -143,3 +143,16 @@ test('the IndexNow key file proves the site to Bing and only our own pages are s
   for (const url of body.urlList) assert.ok(url.startsWith(SITE + '/'), url);
   assert.deepEqual(payload(['https://example.com/x', SITE + '/faq']).urlList, [SITE + '/faq']);
 });
+
+test('old addresses Google still visits are sent to a live page', () => {
+  const {redirects} = JSON.parse(read('vercel.json'));
+  const to = source => (redirects.find(rule => rule.source === source) || {}).destination;
+  for (const old of ['/home', '/Home', '/homepage', '/mo']) assert.equal(to(old), '/', old);
+  assert.equal(to('/blog-questions-ask-before'), '/blog-questions-ask-before-hire-florida-builder');
+  for (const rule of redirects) {
+    assert.equal(rule.permanent, true, rule.source);
+    const page = rule.destination === '/' ? 'index' : rule.destination.slice(1);
+    assert.ok(pageExists(page), 'redirect target exists: ' + rule.destination);
+    assert.ok(!pageExists(rule.source.slice(1)), 'a redirect never hides a real page: ' + rule.source);
+  }
+});
