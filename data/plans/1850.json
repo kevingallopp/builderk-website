@@ -1,0 +1,183 @@
+{
+  "slug": "1850",
+  "name": null,
+  "status": "review",
+  "heated_sqft": 1850,
+  "garage_sqft": 460,
+  "covered_outdoor_sqft": 275,
+  "porch_sqft": 75,
+  "lanai_sqft": 200,
+  "under_roof_sqft": 2585,
+  "width_ft": 50,
+  "depth_ft": 61,
+  "stories": 1,
+  "beds": 3,
+  "baths": 2,
+  "garage_cars": 2,
+  "ceiling_ft": 10,
+  "highlights": [
+    "The primary suite sits across the great room from the two secondary bedrooms.",
+    "An eight-foot kitchen island seats three and faces the great room.",
+    "Sliding doors open to a 20 by 10 ft covered lanai."
+  ],
+  "rooms": [
+    {
+      "name": "Covered Lanai",
+      "level": 1,
+      "width_in": 240,
+      "depth_in": 120
+    },
+    {
+      "name": "Dining",
+      "level": 1,
+      "width_in": 141,
+      "depth_in": 115
+    },
+    {
+      "name": "Great Room",
+      "level": 1,
+      "width_in": 257,
+      "depth_in": 152
+    },
+    {
+      "name": "Primary Suite",
+      "level": 1,
+      "width_in": 179,
+      "depth_in": 165
+    },
+    {
+      "name": "Walk-in",
+      "level": 1,
+      "width_in": 70,
+      "depth_in": 115
+    },
+    {
+      "name": "Bath 1",
+      "level": 1,
+      "width_in": 104,
+      "depth_in": 115
+    },
+    {
+      "name": "Linen",
+      "level": 1,
+      "width_in": 53,
+      "depth_in": 27
+    },
+    {
+      "name": "Pantry",
+      "level": 1,
+      "width_in": 53,
+      "depth_in": 96
+    },
+    {
+      "name": "Kitchen",
+      "level": 1,
+      "width_in": 199,
+      "depth_in": 134
+    },
+    {
+      "name": "Bedroom 2",
+      "level": 1,
+      "width_in": 136,
+      "depth_in": 137
+    },
+    {
+      "name": "Bath 2",
+      "level": 1,
+      "width_in": 136,
+      "depth_in": 68
+    },
+    {
+      "name": "Bedroom 3",
+      "level": 1,
+      "width_in": 136,
+      "depth_in": 126
+    },
+    {
+      "name": "Laundry",
+      "level": 1,
+      "width_in": 84,
+      "depth_in": 117
+    },
+    {
+      "name": "A/C",
+      "level": 1,
+      "width_in": 36,
+      "depth_in": 58
+    },
+    {
+      "name": "Flex Room",
+      "level": 1,
+      "width_in": 130,
+      "depth_in": 109
+    },
+    {
+      "name": "Foyer",
+      "level": 1,
+      "width_in": 69,
+      "depth_in": 109
+    },
+    {
+      "name": "2-car Garage",
+      "level": 1,
+      "width_in": 222,
+      "depth_in": 267
+    },
+    {
+      "name": "Front Porch",
+      "level": 1,
+      "width_in": 150,
+      "depth_in": 72
+    }
+  ],
+  "drawings": [
+    {
+      "level": 1,
+      "svg": "images/plans/1850/plan-level-1.svg",
+      "webp": "images/plans/1850/plan-level-1-2000.webp",
+      "alt": "Furnished floor plan rendering of the 1,850 sq ft home with room dimensions, three bedrooms, two baths and a front flex room."
+    }
+  ],
+  "exteriors": [
+    {
+      "style": "modern",
+      "large": "images/plans/1850/exterior-modern-1600.webp",
+      "small": "images/plans/1850/exterior-modern-800.webp",
+      "alt": "Rendering of the 1,850 sq ft Modern exterior with a flat roof, white stucco porch columns, black window frames and a dark double garage door."
+    },
+    {
+      "style": "coastal",
+      "large": "images/plans/1850/exterior-coastal-1600.webp",
+      "small": "images/plans/1850/exterior-coastal-800.webp",
+      "alt": "Rendering of the 1,850 sq ft Coastal exterior with pale gray siding, white trim and a standing seam metal roof."
+    },
+    {
+      "style": "traditional",
+      "large": "images/plans/1850/exterior-traditional-1600.webp",
+      "small": "images/plans/1850/exterior-traditional-800.webp",
+      "alt": "Rendering of the 1,850 sq ft Traditional exterior with cream stucco, a terracotta tile roof and a wood garage door."
+    }
+  ],
+  "interiors": [
+    {
+      "room": "great-room",
+      "large": "images/plans/1850/interior-great-room-1600.webp",
+      "small": "images/plans/1850/interior-great-room-800.webp",
+      "alt": "Rendering from the great room toward the open kitchen with white upper cabinets, oak base cabinets and a three-seat island."
+    },
+    {
+      "room": "primary-suite",
+      "large": "images/plans/1850/interior-primary-suite-1600.webp",
+      "small": "images/plans/1850/interior-primary-suite-800.webp",
+      "alt": "Rendering of the primary suite with a king bed, two nightstands and a pair of windows overlooking the backyard."
+    }
+  ],
+  "overhead": [
+    {
+      "level": 1,
+      "large": "images/plans/1850/overhead-level-1-1600.webp",
+      "alt": "Roofless 3D rendering of the furnished one-story home with split bedrooms, an open kitchen, a covered lanai and a two-car garage."
+    }
+  ],
+  "origin": "BuilderK original"
+}
