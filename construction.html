@@ -31,8 +31,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/a5.css?v=6">
+<link rel="stylesheet" href="/css/a5.css?v=7">
+<link rel="stylesheet" href="/css/real-builds.css?v=1">
 <script defer src="/scripts/a5.js?v=5"></script>
+<script defer src="/scripts/real-builds.js?v=1"></script>
 <style>
 /* gallery pages: photo hero with filter pills */
 .gal-hero { --hero-min: 660px; }
@@ -57,6 +59,16 @@
   .filter-tab, .style-tab { height: 40px; font-size: 14.5px; }
   .gallery-count { font-size: 13.5px; }
 }
+
+/* links to each part of the page, and the photo filters right above the photos they change */
+.gal-jump { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 8px; }
+.gal-jump a { min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid rgba(245, 242, 237, 0.32); color: var(--a5-on-dark-soft); font: 700 15.5px/1.2 var(--a5-sans); text-decoration: none; transition: border-color 0.15s ease, color 0.15s ease; }
+.gal-jump a:hover { border-color: rgba(245, 242, 237, 0.75); color: #FFFFFF; }
+.gal-section .gal-filters { margin: 0 0 24px; }
+.gal-section .filter-tab { border-color: #CFCAC0; background: #FFFFFF; color: var(--a5-ink); }
+.gal-section .filter-tab:hover { border-color: var(--a5-ink); color: var(--a5-ink); }
+.gal-section .filter-tab.active { background: var(--a5-ink); border-color: var(--a5-ink); color: #FFFFFF; }
+.gal-section .gallery-count { color: var(--a5-muted); }
 
 /* intro: centered on computers, left aligned on phones */
 .gal-intro { padding-block: 88px; }
@@ -145,6 +157,7 @@
     <nav class="a5-nav" aria-label="Main">
       <a href="/process">How it works</a>
       <a href="/floor-plans">Floor plans</a>
+      <a href="/design-studio">Design studio</a>
       <a href="/construction" aria-current="page">Construction</a>
       <a href="/financing">Financing</a>
       <a href="/calculator">Calculator</a>
@@ -167,6 +180,7 @@
     <a href="/">Home</a>
     <a href="/process">How it works</a>
     <a href="/floor-plans">Floor plans</a>
+    <a href="/design-studio">Design studio</a>
     <a href="/construction" aria-current="page">Construction</a>
     <a href="/financing">Financing</a>
     <a href="/calculator">Calculator</a>
@@ -195,18 +209,64 @@
     <div class="a5-hero-body">
       <h1 class="a5-h1" id="page-title">Built from the <span class="a5-accent">Ground Up</span></h1>
       <p class="a5-hero-sub">Every BuilderK home starts with an idea and follows a clear path through design, permitting, and construction.</p>
-      <div class="gal-filters">
-        <div class="filter-tabs" role="group" aria-label="Filter construction gallery by phase">
-          <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="filter-tab" data-filter="foundation" aria-pressed="false">Foundation</button>
-          <button type="button" class="filter-tab" data-filter="framing" aria-pressed="false">Framing</button>
-          <button type="button" class="filter-tab" data-filter="exterior" aria-pressed="false">Exterior</button>
-          <button type="button" class="filter-tab" data-filter="interior" aria-pressed="false">Interior</button>
-          <button type="button" class="filter-tab" data-filter="finishes" aria-pressed="false">Finishes</button>
-        </div>
-        <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
-      </div>
+      <nav class="gal-jump" aria-label="On this page">
+        <a href="#design-to-real">Design to real house</a>
+        <a href="#month-by-month">One house, month by month</a>
+        <a href="#miami-lake-house">Lake house in Miami</a>
+        <a href="#all-photos">All jobsite photos</a>
+      </nav>
     </div>
+  </div>
+</section>
+
+<!-- Real builds: design and real house, one house in build order, and the lake house. Jobsite photos and videos are BuilderK's own; the design image is a drawing and the text says so. -->
+<section class="rb a5-section a5-bg-white" id="design-to-real" aria-labelledby="rb-pair-title">
+  <div class="a5-wrap rb-top" data-rb-pair>
+    <div class="rb-top-text">
+      <h2 class="a5-h2" id="rb-pair-title">From the drawing to the <span class="a5-hl">real house</span></h2>
+      <p class="a5-p">A one story home we are building in Central Florida. Drag to go from the finished design to the real porch on December 19, with the timber posts up and the roof sheathed.</p>
+      <div class="rb-pair-key"><button type="button" data-to="100">See the design</button><button type="button" data-to="0">See the real house</button></div>
+    </div>
+    <div class="rb-pair" style="--x:50%">
+      <img src="/images/builds/central-florida-porch-2026-12-19.webp" alt="The real house on December 19: timber posts, framed gable and sheathed roof" width="1600" height="996" loading="lazy" decoding="async">
+      <img src="/images/builds/central-florida-porch-design.webp" alt="Design of the same porch finished, with stained timber, cream siding and stone piers" class="over" width="1600" height="996" loading="lazy" decoding="async">
+      <span class="rb-grip" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Slide between the design and the real house">
+    </div>
+  </div>
+</section>
+
+<section class="rb a5-section a5-bg-concrete" id="month-by-month" aria-labelledby="rb-film-title" data-rb-film>
+  <div class="a5-wrap">
+    <div class="a5-head">
+      <div class="a5-head-text">
+        <h2 class="a5-h2" id="rb-film-title">Follow a house <span class="a5-hl">while we build it</span></h2>
+        <p class="a5-p">The same house, from the empty lot in July to the roof in December. These are our own jobsite photos and videos, in the order it went up.</p>
+      </div>
+      <div class="rb-arrows"><button type="button" data-step="-1" aria-label="Previous photo">&#8592;</button><button type="button" data-step="1" aria-label="Next photo">&#8594;</button></div>
+    </div>
+  </div>
+  <div class="rb-film" tabindex="0" role="group" aria-label="Construction photos in order">
+      <figure><img src="/images/builds/central-florida-lot-july.webp" alt="Empty lot in Central Florida before construction" width="1500" height="1035" loading="lazy" decoding="async"><figcaption><b>July</b>The lot, before we started.</figcaption></figure>
+      <figure><img src="/images/builds/central-florida-slab-november.webp" alt="Concrete slab of the house, just poured" width="1500" height="748" loading="lazy" decoding="async"><figcaption><b>November 1</b>Slab poured and curing.</figcaption></figure>
+      <figure><img src="/images/builds/central-florida-block-walls-november.webp" alt="Concrete block walls seen from inside the house" width="1400" height="952" loading="lazy" decoding="async"><figcaption><b>November</b>Block walls up, looking out from inside.</figcaption></figure>
+      <figure><img src="/images/builds/central-florida-front-december.webp" alt="Front of the house with block walls finished and roof trusses on the ground" width="1500" height="1000" loading="lazy" decoding="async"><figcaption><b>December 7</b>Walls done and roof trusses on site.</figcaption></figure>
+      <figure><video data-a5-lazy muted loop playsinline preload="none" poster="/images/builds/central-florida-truss-crane-december.webp" aria-label="Crane lifting a wood roof truss over the block walls"><source data-src="/videos/builds/central-florida-truss-crane-december.mp4" type="video/mp4"></video><figcaption><b>December 7</b>The crane lifts the trusses one by one.</figcaption></figure>
+      <figure><img src="/images/builds/central-florida-roof-trusses-december.webp" alt="Roof trusses in place over the block walls" width="1024" height="768" loading="lazy" decoding="async"><figcaption><b>December 8</b>The roof takes shape.</figcaption></figure>
+      <figure><img src="/images/builds/central-florida-great-room-december.webp" alt="Great room of the house under the roof trusses" width="1500" height="938" loading="lazy" decoding="async"><figcaption><b>December 16</b>The great room, with the roof frame overhead.</figcaption></figure>
+      <figure><video data-a5-lazy muted loop playsinline preload="none" poster="/images/builds/central-florida-front-walk-december.webp" aria-label="Walking along the front of the house, with the roof deck on and the timber porch in progress"><source data-src="/videos/builds/central-florida-front-walk-december.mp4" type="video/mp4"></video><figcaption><b>December 18</b>Roof deck on and the timber porch going up.</figcaption></figure>
+  </div>
+</section>
+
+<section class="rb a5-section a5-bg-dark" id="miami-lake-house" aria-labelledby="rb-lake-title">
+  <div class="a5-wrap rb-lake">
+    <video data-a5-lazy muted loop playsinline preload="none" poster="/images/builds/miami-lake-house-drone.webp" aria-label="Drone view of the back of the house, block below and steel above"><source data-src="/videos/builds/miami-lake-house-drone.mp4" type="video/mp4"></video>
+    <div class="rb-lake-text">
+      <h2 class="a5-h2" id="rb-lake-title">Two stories on a lake in Miami</h2>
+      <p class="a5-p">Concrete block on the first floor, light gauge steel on the second. About 4,100 sq ft of living area, 4 bedrooms and 5 baths.</p>
+    </div>
+    <img src="/images/builds/miami-lake-house-second-floor.webp" alt="Steel framing on the second floor with the lake behind it" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/images/builds/miami-lake-house-roof-trusses.webp" alt="Steel roof trusses in place, seen from the air" width="1600" height="900" loading="lazy" decoding="async">
   </div>
 </section>
 
@@ -219,8 +279,19 @@
   </div>
 </section>
 
-<section class="gal-section a5-bg-concrete" aria-label="Construction photos and videos">
+<section class="gal-section a5-bg-concrete" id="all-photos" aria-label="Construction photos and videos">
   <div class="a5-wrap">
+    <div class="gal-filters">
+      <div class="filter-tabs" role="group" aria-label="Filter construction gallery by phase">
+        <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-tab" data-filter="foundation" aria-pressed="false">Foundation</button>
+        <button type="button" class="filter-tab" data-filter="framing" aria-pressed="false">Framing</button>
+        <button type="button" class="filter-tab" data-filter="exterior" aria-pressed="false">Exterior</button>
+        <button type="button" class="filter-tab" data-filter="interior" aria-pressed="false">Interior</button>
+        <button type="button" class="filter-tab" data-filter="finishes" aria-pressed="false">Finishes</button>
+      </div>
+      <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+    </div>
     <div class="gallery-grid">
  <!-- Construction update: September 18, 2026 -->
  <div class="gallery-item gv" data-category="framing" data-title="Telehandler Lifting Steel onto Walls">

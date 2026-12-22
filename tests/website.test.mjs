@@ -18,7 +18,8 @@ function inline(w,page,marker){
 test('all shipped inline JavaScript parses',()=>{
   const files=readdirSync(new URL('..',import.meta.url)).filter(x=>x.endsWith('.html')).concat('referral-program/index.html');
   for(const name of files)for(const match of read(name).matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g))
-    if(!/application\/ld\+json/.test(match[1]))new vm.Script(match[2],{filename:name});
+    if(/type="importmap"/.test(match[1]))assert.ok(JSON.parse(match[2]).imports,name);
+    else if(!/application\/ld\+json/.test(match[1]))new vm.Script(match[2],{filename:name});
 });
 test('1977 plan carries its exact area, 4 beds and 2.5 baths',async()=>{
   const {d,w}=dom('floor-plan-1977-sq-ft.html');evalScript(w,'scripts/pricing-config.js');evalScript(w,'scripts/plan-pricing.js');await tick();

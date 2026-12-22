@@ -91,10 +91,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/a5.css?v=6">
+<link rel="stylesheet" href="/css/a5.css?v=7">
 <script src="/scripts/pricing-config.js"></script>
 <script src="/scripts/plan-pricing.js"></script>
+<link rel="stylesheet" href="/css/real-builds.css?v=1">
 <script defer src="/scripts/a5.js?v=5"></script>
+<script defer src="/scripts/real-builds.js?v=1"></script>
 <style>
 /* plan page: dark hero with the specs, the planning range and the drawing */
 .pd-hero { position: relative; background: var(--a5-dark); color: var(--a5-on-dark); }
@@ -237,6 +239,7 @@
     <nav class="a5-nav" aria-label="Main">
       <a href="/process">How it works</a>
       <a href="/floor-plans" aria-current="page">Floor plans</a>
+      <a href="/design-studio">Design studio</a>
       <a href="/construction">Construction</a>
       <a href="/financing">Financing</a>
       <a href="/calculator">Calculator</a>
@@ -259,6 +262,7 @@
     <a href="/">Home</a>
     <a href="/process">How it works</a>
     <a href="/floor-plans" aria-current="page">Floor plans</a>
+    <a href="/design-studio">Design studio</a>
     <a href="/construction">Construction</a>
     <a href="/financing">Financing</a>
     <a href="/calculator">Calculator</a>
@@ -304,6 +308,27 @@
           <a href="/calculator" class="a5-btn pd-btn-ghost">Price it on my lot</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="rb a5-section a5-bg-white" id="fronts" aria-labelledby="pd-looks-title">
+  <div class="a5-wrap">
+    <div class="a5-head">
+      <div class="a5-head-text">
+        <h2 class="a5-h2" id="pd-looks-title">Pick how it <span class="a5-hl">looks outside</span></h2>
+        <p class="a5-p">Same rooms, four different fronts. These are designs, and we redraw the front you like to fit this plan and your lot.</p>
+      </div>
+    </div>
+    <div class="rb-looks" data-rb-looks>
+      <div class="rb-chips" role="group" aria-label="Exterior style">
+        <button type="button" data-look="c1-coastal-1-story-classic-beach" data-alt="Coastal style front for a one story home, design" aria-pressed="true">Coastal</button>
+        <button type="button" data-look="co1-contemporary-1-story-clean-lines" data-alt="Contemporary style front for a one story home, design" aria-pressed="false">Contemporary</button>
+        <button type="button" data-look="t1-traditional-1-story-classic-florida" data-alt="Traditional style front for a one story home, design" aria-pressed="false">Traditional</button>
+        <button type="button" data-look="t2-traditional-1-story-mediterranean-touch" data-alt="Mediterranean style front for a one story home, design" aria-pressed="false">Mediterranean</button>
+      </div>
+      <img src="/images/facades/c1-coastal-1-story-classic-beach-2000.webp" srcset="/images/facades/c1-coastal-1-story-classic-beach-900.webp 900w, /images/facades/c1-coastal-1-story-classic-beach-2000.webp 2000w" sizes="(max-width: 1440px) 94vw, 1312px" alt="Coastal style front for a one story home, design" width="2000" height="1138" loading="lazy" decoding="async">
+      <p class="rb-looks-next"><a class="a5-link" href="/design-studio">Then try floors and cabinets in 3D</a></p>
     </div>
   </div>
 </section>

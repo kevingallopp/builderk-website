@@ -1,0 +1,61 @@
+/* Real builds: design and real house slider, photos in build order, the lake house, and the front of each plan. */
+.rb * { min-width: 0; }
+.rb button { color: inherit; cursor: pointer; }
+
+/* ---------- design and real house ---------- */
+.rb-top { display: grid; grid-template-columns: minmax(250px, .36fr) minmax(0, 1fr); gap: 0 clamp(28px, 3.4vw, 56px); align-items: center; }
+.rb-top-text { display: flex; flex-direction: column; gap: 18px; }
+.rb-pair { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 1600 / 996; max-height: 80vh; width: 100%; background: #E9E6E0; touch-action: pan-y; }
+.rb-pair img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+.rb-pair .over { clip-path: inset(0 calc(100% - var(--x)) 0 0); }
+.rb-pair::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--x); width: 3px; margin-left: -1.5px; background: #FFFFFF; pointer-events: none; }
+.rb-grip { position: absolute; z-index: 2; top: 50%; left: var(--x); width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: #FFFFFF; color: var(--a5-ink); display: grid; place-items: center; pointer-events: none; box-shadow: 0 6px 22px rgba(0, 0, 0, .35); }
+.rb-pair input { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.rb-pair:has(input:focus-visible) .rb-grip { outline: 3px solid var(--a5-orange); outline-offset: 3px; }
+.rb-pair.slide .over, .rb-pair.slide::after, .rb-pair.slide .rb-grip { transition: clip-path .6s var(--a5-ease-out), left .6s var(--a5-ease-out); }
+.rb-pair-key { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.rb-pair-key button { min-height: 44px; padding: 0 2px; background: none; border: 0; font: 700 16px/1.2 var(--a5-sans); color: var(--a5-ink); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; text-decoration-color: #CFCAC0; }
+.rb-pair-key button:hover { text-decoration-color: var(--a5-orange); }
+
+/* ---------- photos in build order ---------- */
+.rb-arrows { display: flex; gap: 8px; }
+.rb-arrows button { width: 52px; height: 52px; border-radius: 13px; border: 1.5px solid var(--a5-ink); background: none; font-size: 22px; line-height: 1; }
+.rb-arrows button:hover { background: var(--a5-ink); color: #FFFFFF; }
+.rb-arrows button:disabled { opacity: .3; cursor: default; background: none; color: inherit; }
+.rb-film { --edge: max(var(--a5-gutter), calc((100vw - var(--a5-max)) / 2 + var(--a5-gutter))); display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); padding-inline: var(--edge); padding-bottom: 14px; scrollbar-width: thin; scrollbar-color: #B9B3A9 transparent; }
+.rb-film:focus-visible { outline: 3px solid var(--a5-ink); outline-offset: 4px; }
+.rb-film figure { flex: none; margin: 0; width: min(760px, 82vw); scroll-snap-align: start; }
+.rb-film :is(img, video) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; background: #D9D5CC; }
+.rb-film figcaption { display: flex; gap: 14px; align-items: baseline; padding: 14px 2px 0; color: var(--a5-body); font-size: 16px; line-height: 1.5; }
+.rb-film b { flex: none; font: 800 28px/1 var(--a5-cond); text-transform: uppercase; color: var(--a5-ink); }
+
+/* ---------- the lake house ---------- */
+.rb-lake { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
+.rb-lake > :is(img, video) { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #1D1B19; }
+.rb-lake > video { grid-column: 1 / 9; aspect-ratio: 16 / 9; }
+.rb-lake-text { grid-column: 9 / 13; align-self: end; display: flex; flex-direction: column; gap: 16px; padding: 0 0 8px 20px; }
+.rb-lake > img { grid-column: span 6; aspect-ratio: 16 / 9; }
+
+/* ---------- one plan, several fronts ---------- */
+.rb-looks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.rb-looks > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 74vh; object-fit: cover; border-radius: 14px; background: #E9E6E0; }
+.rb-looks-next { margin: 4px 0 0; }
+.rb-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.rb-chips button { min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1.5px solid #CFCAC0; background: #FFFFFF; font: 700 15px/1.2 var(--a5-sans); }
+.rb-chips button:hover { border-color: var(--a5-ink); }
+.rb-chips button[aria-pressed=true] { background: var(--a5-ink); border-color: var(--a5-ink); color: #FFFFFF; }
+
+@media (max-width: 899px) {
+  .rb-top { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .rb-top-text { display: contents; }
+  .rb-pair { order: 1; margin-inline: calc(var(--a5-gutter) * -1); width: auto; border-radius: 0; aspect-ratio: 4 / 3; max-height: none; }
+  .rb-pair img { object-position: 50% 50%; }
+  .rb-pair-key { order: 2; justify-content: space-between; margin-top: -8px; }
+  .rb-arrows { display: none; }
+  .rb-film figcaption { flex-direction: column; gap: 4px; }
+  .rb-lake { gap: 12px; }
+  .rb-lake > video, .rb-lake-text { grid-column: 1 / -1; }
+  .rb-lake-text { order: -1; padding: 0 0 8px; }
+  .rb-chips { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .rb-pair.slide *, .rb-pair.slide::after { transition: none !important; } }
