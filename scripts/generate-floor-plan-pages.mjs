@@ -39,41 +39,6 @@ const plans = [
     },
   },
   {
-    sqft: 1850,
-    beds: "3",
-    baths: "2",
-    garage: "2-Car",
-    story: "Single Story",
-    storyFilter: "1-story",
-    sizeFilter: "medium",
-    slug: "floor-plan-1850-sq-ft",
-    image: "plan-1850.svg",
-    tagline: "A single-story plan with a flexible front room, open gathering space, and a split-bedroom arrangement for privacy.",
-    highlights: ["Front flex room or office", "Split-bedroom layout", "Covered lanai connection"],
-    layout: {
-      panels: [
-        {
-          title: "First Floor",
-          rooms: [
-            [50, 70, 230, 160, "Flex / Office"],
-            [280, 70, 290, 220, "Great Room"],
-            [570, 70, 230, 170, "Kitchen"],
-            [800, 70, 170, 170, "Dining"],
-            [280, 290, 520, 90, "Covered Lanai"],
-            [50, 230, 275, 230, "Primary Suite"],
-            [325, 380, 135, 110, "Primary Bath"],
-            [460, 380, 125, 110, "WIC"],
-            [800, 240, 170, 125, "Bed 2"],
-            [800, 365, 170, 125, "Bed 3"],
-            [650, 380, 150, 110, "Bath 2"],
-            [970, 70, 280, 260, "2-Car Garage"],
-            [970, 330, 280, 160, "Laundry / Drop"],
-          ],
-        },
-      ],
-    },
-  },
-  {
     sqft: 2200,
     beds: "4",
     baths: "3",
@@ -247,6 +212,7 @@ const plans = [
 
 const existingPlans = [
   { sqft: 1700, beds: "3", baths: "2", garage: "2-Car", story: "Single Story", slug: "floor-plan-1700-sq-ft", image: "plan-1700.png" },
+  { sqft: 1850, beds: "3", baths: "2", garage: "2-Car", story: "Single Story", slug: "floor-plan-1850-sq-ft", image: "home/plan-1850.webp" },
   { sqft: 1977, beds: "4", baths: "2.5", garage: "2-Car", story: "Two Story", slug: "floor-plan-1977-sq-ft", image: "plan-1977.png" },
   { sqft: 2377, beds: "5", baths: "3", garage: "2-Car", story: "Two Story", slug: "floor-plan-2377-sq-ft", image: "plan-2377.png" },
 ];

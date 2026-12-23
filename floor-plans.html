@@ -18,13 +18,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Floor Plans, BuilderK Custom Home Builder Florida</title>
-<meta name="description" content="Browse BuilderK's five currently published Florida floor plan drawings, from 1,250 to 2,385 sq ft, with transparent planning ranges and customization options.">
+<meta name="description" content="Browse BuilderK's six currently published Florida floor plan drawings, from 1,250 to 2,385 sq ft, with transparent planning ranges and customization options.">
 <meta name="keywords" content="florida home floor plans, custom home plans, 1 story home plans florida, 2 story home plans, custom home builder florida, build on your lot">
 <link rel="canonical" href="https://www.builderk.com/floor-plans">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Floor Plans, BuilderK Custom Homes">
-<meta property="og:description" content="Browse five currently published floor plan drawings from 1,250 to 2,385 sq ft, or develop a custom plan for your lot.">
+<meta property="og:description" content="Browse six currently published floor plan drawings from 1,250 to 2,385 sq ft, or develop a custom plan for your lot.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.builderk.com/floor-plans">
 
@@ -34,9 +34,9 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "BuilderK Florida floor plans",
-  "description": "Browse BuilderK's five currently published Florida floor plan drawings, from 1,250 to 2,385 sq ft, with transparent planning ranges and customization options.",
+  "description": "Browse BuilderK's six currently published Florida floor plan drawings, from 1,250 to 2,385 sq ft, with transparent planning ranges and customization options.",
   "url": "https://www.builderk.com/floor-plans",
-  "numberOfItems": 5,
+  "numberOfItems": 6,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -47,24 +47,30 @@
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "1,850 Sq Ft Floor Plan, 3 Bed 2 Bath",
+      "url": "https://www.builderk.com/floor-plan-1850-sq-ft"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "1,977 Sq Ft Floor Plan, 4 Bed 2.5 Bath",
       "url": "https://www.builderk.com/floor-plan-1977-sq-ft"
     },
     {
       "@type": "ListItem",
-      "position": 3,
+      "position": 4,
       "name": "2,377 Sq Ft Floor Plan, 5 Bed 3 Bath",
       "url": "https://www.builderk.com/floor-plan-2377-sq-ft"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "name": "1,250 Sq Ft Floor Plan, 3 Bed 2 Bath",
       "url": "https://www.builderk.com/floor-plan-1250-sq-ft"
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "name": "2,385 Sq Ft Floor Plan, 3 Bed 3 Bath",
       "url": "https://www.builderk.com/floor-plan-2385-sq-ft"
     }
@@ -113,16 +119,13 @@
 .plan-card:hover .plan-card-cta { text-decoration-color: var(--a5-orange); }
 
 /* the cards that are not plans */
-.plan-card-custom { padding: 30px 28px 28px; gap: 14px; align-items: flex-start; justify-content: center; }
+.plan-card-custom { padding: 30px 28px 28px; gap: 14px; align-items: flex-start; justify-content: flex-start; }
 .plan-card-custom .a5-icon { width: 64px; height: 64px; }
-.plan-card-custom.plan-card-wide .a5-icon { width: 72px; height: 72px; }
 .pc-text { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .plan-card-custom h2 { margin: 0; font-family: var(--a5-cond); font-weight: 800; font-size: 30px; line-height: 1; text-transform: uppercase; }
 .plan-card-custom p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--a5-body); }
 .cta-arrow { margin-top: 4px; min-height: 48px; padding: 0 20px; border-radius: 12px; border: 1.5px solid var(--a5-ink); display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15.5px; }
 .plan-card-custom:hover .cta-arrow { background: var(--a5-ink); color: #FFFFFF; }
-.plan-card-wide { grid-column: span 3; flex-direction: row; justify-content: flex-start; gap: 24px; padding: 30px 30px 30px 28px; }
-.plan-card-wide .pc-text { flex: 1; min-width: 0; }
 
 /* closing call to action */
 .pl-cta { padding-block: 104px; }
@@ -133,7 +136,8 @@
 
 @media (max-width: 1199px) {
   .plans-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .plan-card, .plan-card-wide { grid-column: span 1; }
+  .plan-card { grid-column: span 1; }
+  .plans-grid > :last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 899px) {
   .fp-hero .a5-hero-photo::after { display: none; }
@@ -150,14 +154,15 @@
   .fp-plans { padding-block: 28px 48px; }
   .catalog-note { margin-bottom: 16px; padding: 12px 14px; font-size: 13.5px; }
   .plans-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .plan-card, .plan-card-wide { grid-column: auto; border-radius: 14px; }
+  .plan-card, .plans-grid > :last-child { grid-column: auto; }
+  .plan-card { border-radius: 14px; }
   .plan-card-img { height: 224px; }
   .plan-card-body { padding: 16px; gap: 10px; }
   .plan-card-title { font-size: 28px; }
   .plan-card-specs { font-size: 14.5px; }
   .plan-card-price { padding: 11px 13px; font-size: 25px; }
-  .plan-card-custom, .plan-card-wide { flex-direction: column; gap: 14px; padding: 24px 18px 22px; }
-  .plan-card-custom .a5-icon, .plan-card-custom.plan-card-wide .a5-icon { width: 56px; height: 56px; }
+  .plan-card-custom { flex-direction: column; gap: 14px; padding: 24px 18px 22px; }
+  .plan-card-custom .a5-icon { width: 56px; height: 56px; }
   .plan-card-custom h2 { font-size: 28px; }
   .plan-card-custom p { font-size: 15.5px; }
   .pl-cta { padding-block: 56px; }
@@ -229,7 +234,7 @@
     <div class="a5-hero-body">
       <div class="a5-hero-label">Floor plans</div>
       <h1 class="a5-h1" id="fp-title">Find Your Perfect <span class="a5-accent">Plan</span></h1>
-      <p class="a5-hero-sub">Browse our five plans. Pick one as a starting point, and we check it against your lot, the code and your budget before we price it.</p>
+      <p class="a5-hero-sub">Browse our six plans. Pick one as a starting point, and we check it against your lot, the code and your budget before we price it.</p>
       <a class="a5-btn a5-btn-hero fp-cta-desk" href="/contact">Get my free consultation <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
     </div>
     <div class="fp-filterbar">
@@ -242,7 +247,7 @@
       <button type="button" class="filter-tab" data-filter="small" aria-pressed="false">Under 2,000 sq ft</button>
       <button type="button" class="filter-tab" data-filter="large" aria-pressed="false">2,000 sq ft and up</button>
       </div>
-      <p class="plan-count" id="plan-count" aria-live="polite">5 plans shown</p>
+      <p class="plan-count" id="plan-count" aria-live="polite">6 plans shown</p>
     </div>
     <div class="fp-cta-phone">
       <a class="a5-btn a5-btn-hero" href="/contact">Get my free consultation <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
@@ -260,6 +265,15 @@
   <div class="plan-card-body">
     <h2 class="plan-card-title">1,700 Sq Ft Plan</h2>
     <p class="plan-card-specs"><span>3 bed</span><span>2 bath</span><span>1,700 sq ft</span><span>Two car</span></p>
+    <div class="plan-card-price" data-plan-range><small>Standard planning range</small></div>
+    <div class="plan-card-footer"><span class="plan-card-cta">View plan<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span><span class="plan-card-story">Single story</span></div>
+  </div>
+</a>
+<a href="/floor-plan-1850-sq-ft" class="plan-card" data-story="1-story" data-size="small" data-beds="3" data-sqft="1850">
+  <div class="plan-card-img"><img src="/images/home/plan-1850.webp" alt="1,850 sq ft single story 3 bed 2 bath floor plan, BuilderK" width="1000" height="1233" loading="lazy" decoding="async"></div>
+  <div class="plan-card-body">
+    <h2 class="plan-card-title">1,850 Sq Ft Plan</h2>
+    <p class="plan-card-specs"><span>3 bed</span><span>2 bath</span><span>1,850 sq ft</span><span>Two car</span></p>
     <div class="plan-card-price" data-plan-range><small>Standard planning range</small></div>
     <div class="plan-card-footer"><span class="plan-card-cta">View plan<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span><span class="plan-card-story">Single story</span></div>
   </div>
@@ -313,7 +327,7 @@
     <span class="cta-arrow">Start a custom design<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
   </div>
 </a>
-<a href="/calculator" class="plan-card plan-card-custom plan-card-wide">
+<a href="/calculator" class="plan-card plan-card-custom">
   <svg width="64" height="64" class="a5-icon" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink: 0"><defs><radialGradient id="mBk3" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#F7DA8E"></stop><stop offset="0.6" stop-color="#E2B25A"></stop><stop offset="1" stop-color="#BF8733"></stop></radialGradient></defs><ellipse cx="32" cy="59" rx="20" ry="3.2" fill="#000000" opacity="0.18"></ellipse><path d="M32 22 C19 23 10 34 11 45 C12 54 20 58 32 58 C44 58 52 54 53 45 C54 34 45 23 32 22 Z" fill="url(#mBk3)" stroke="#8A5A1B" stroke-width="1.6" stroke-linejoin="round"></path><path d="M23 9 C26 12 38 12 41 9 C42 13 39 18 35 20 L29 20 C25 18 22 13 23 9 Z" fill="#E7BD66" stroke="#8A5A1B" stroke-width="1.5" stroke-linejoin="round"></path><rect x="25" y="18.5" width="14" height="4.5" rx="2.2" fill="#7A4A12"></rect><path d="M17 36 C18 30 22 27 26 26" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.5" fill="none"></path><text x="32" y="49" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-weight="700" font-size="20" fill="#1F7A3A">$</text></svg>
   <div class="pc-text">
     <h2>Build a Planning Range</h2>
@@ -321,7 +335,7 @@
     <span class="cta-arrow">Run the numbers<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
   </div>
 </a>
-<a href="/contact" class="plan-card plan-card-custom plan-card-wide">
+<a href="/contact" class="plan-card plan-card-custom">
   <svg width="64" height="64" class="a5-icon" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink: 0"><defs><linearGradient id="bpSk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D8BFD"></stop><stop offset="1" stop-color="#1F5FD1"></stop></linearGradient><linearGradient id="bpRk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CC0FF"></stop><stop offset="0.5" stop-color="#4A92F7"></stop><stop offset="1" stop-color="#2566D4"></stop></linearGradient><linearGradient id="bpPk1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD24D"></stop><stop offset="1" stop-color="#F5A524"></stop></linearGradient></defs><ellipse cx="32" cy="59" rx="22" ry="3.2" fill="#000000" opacity="0.18"></ellipse><rect x="8" y="12" width="48" height="42" rx="4" fill="url(#bpSk1)" stroke="#143F8F" stroke-width="1.5"></rect><path d="M14 18 V50 M20 18 V50 M26 18 V50 M32 18 V50 M38 18 V50 M44 18 V50 M50 18 V50 M12 22 H54 M12 28 H54 M12 34 H54 M12 40 H54 M12 46 H54" stroke="#FFFFFF" stroke-width="0.6" opacity="0.22"></path><path d="M15 21 H49 V47 H15 Z M15 35 H29 M29 21 V41 M38 35 H49" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"></path><path d="M29 41 A6 6 0 0 0 35 47" fill="none" stroke="#FFFFFF" stroke-width="1.4"></path><rect x="5" y="7" width="54" height="9" rx="4.5" fill="url(#bpRk1)" stroke="#143F8F" stroke-width="1.5"></rect><path d="M10 9.5 H54" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.6"></path><g transform="rotate(-38 46 46)"><rect x="34" y="42" width="22" height="7" rx="1.5" fill="url(#bpPk1)" stroke="#8A5A00" stroke-width="1"></rect><path d="M56 42 L63 45.5 L56 49 Z" fill="#F6D7A7" stroke="#8A5A00" stroke-width="1"></path><path d="M60.5 44.3 L63 45.5 L60.5 46.7 Z" fill="#374151"></path><rect x="30" y="42" width="4" height="7" rx="1" fill="#F5A3C7" stroke="#8A5A00" stroke-width="1"></rect></g></svg>
   <div class="pc-text">
     <h2>Bring Your Own Plan</h2>
