@@ -147,15 +147,15 @@
     },
     {
       "style": "coastal",
-      "large": "images/plans/1850/exterior-coastal-1600.webp",
-      "small": "images/plans/1850/exterior-coastal-800.webp",
-      "alt": "Rendering of the 1,850 sq ft Coastal exterior with pale gray siding, white trim and a standing seam metal roof."
+      "large": "images/plans/1850/exterior-coastal-stucco-1600.webp",
+      "small": "images/plans/1850/exterior-coastal-stucco-800.webp",
+      "alt": "Rendering of the 1,850 sq ft Coastal exterior with pale gray stucco, white trim and a standing seam metal roof."
     },
     {
       "style": "traditional",
-      "large": "images/plans/1850/exterior-traditional-shingle-1600.webp",
-      "small": "images/plans/1850/exterior-traditional-shingle-800.webp",
-      "alt": "Rendering of the 1,850 sq ft Traditional exterior with cream stucco, a shingle roof and a white garage door."
+      "large": "images/plans/1850/exterior-traditional-black-roof-1600.webp",
+      "small": "images/plans/1850/exterior-traditional-black-roof-800.webp",
+      "alt": "Rendering of the 1,850 sq ft Traditional exterior with white stucco, a black shingle roof, black windows and a white garage door."
     }
   ],
   "interiors": [
