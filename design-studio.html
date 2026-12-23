@@ -17,13 +17,13 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>3D Design Studio, Floors and Kitchen Finishes | BuilderK</title>
-<meta name="description" content="Try LVP or porcelain tile floors, cabinet colors, quartz counters and backsplash tile on a 3D kitchen. Copy your picks and bring them to your first call with BuilderK.">
+<title>3D Design Studio, Kitchen and Bathroom Finishes | BuilderK</title>
+<meta name="description" content="Try floors, tile, cabinets, vanities, quartz and metal finishes on a 3D kitchen and a 3D bathroom. Copy your picks and bring them to your first call with BuilderK.">
 <link rel="canonical" href="https://www.builderk.com/design-studio">
 
 <!-- Open Graph -->
-<meta property="og:title" content="3D Design Studio, Floors and Kitchen Finishes | BuilderK">
-<meta property="og:description" content="Try LVP or porcelain tile floors, cabinet colors, quartz counters and backsplash tile on a 3D kitchen. Copy your picks and bring them to your first call with BuilderK.">
+<meta property="og:title" content="3D Design Studio, Kitchen and Bathroom Finishes | BuilderK">
+<meta property="og:description" content="Try floors, tile, cabinets, vanities, quartz and metal finishes on a 3D kitchen and a 3D bathroom. Copy your picks and bring them to your first call with BuilderK.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.builderk.com/design-studio">
 
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/a5.css?v=7">
-<link rel="stylesheet" href="/css/design-studio.css?v=1">
+<link rel="stylesheet" href="/css/design-studio.css?v=2">
 <script defer src="/scripts/a5.js?v=5"></script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/"}}</script>
 </head>
@@ -93,14 +93,15 @@
 <section class="ds-hero" aria-labelledby="page-title">
   <div class="ds-hero-inner">
     <h1 class="a5-h1" id="page-title">Try your finishes in <span class="a5-accent">3D</span></h1>
-    <p class="a5-hero-sub">Drag to look around the kitchen. Switch the floor between LVP and porcelain tile, then change the cabinets, the counter and the backsplash.</p>
+    <p class="a5-hero-sub">Pick the kitchen or the bathroom and drag to look around. Switch the floor between LVP and porcelain tile, then change the cabinets, the tile, the counter and the metal.</p>
   </div>
 </section>
 
-<section class="bench" aria-label="3D kitchen and finishes">
+<section class="bench" aria-label="3D rooms and finishes">
   <div class="stage-wrap">
     <div class="stage" id="stage"></div>
-    <div class="wait" id="wait"><p>Loading the kitchen</p><progress id="bar" max="100" value="4" aria-label="Loading"></progress></div>
+    <div class="wait" id="wait"><p id="wait-text">Loading the room</p><progress id="bar" max="100" value="4" aria-label="Loading"></progress></div>
+    <div class="rooms" id="rooms" role="group" aria-label="Room"></div>
     <div class="views" id="views" role="group" aria-label="Camera"></div>
   </div>
   <div class="panel">
@@ -108,7 +109,7 @@
     <div id="options"></div>
     <div class="presets"><h2>Or start with a full look</h2><div class="chips" id="presets"></div></div>
     <div class="picks">
-      <h2>Your kitchen</h2>
+      <h2 id="picks-title">Your kitchen</h2>
       <dl id="picks"></dl>
       <button type="button" class="a5-btn a5-btn-dark" id="copy">Copy my picks</button>
       <p class="a5-small" id="copied" role="status">Bring them to your first call. We price the real products with you.</p>
@@ -120,13 +121,16 @@
   <div class="a5-wrap">
     <div class="a5-head"><div class="a5-head-text">
       <h2 class="a5-h2" id="list-title">What you can <span class="a5-hl">try here</span></h2>
-      <p class="a5-p">The kitchen is an example room and the colors are a guide. You approve real samples before anything is ordered for your house.</p>
+      <p class="a5-p">Both rooms are examples and the colors are a guide. You approve real samples before anything is ordered for your house.</p>
     </div></div>
     <div class="ds-list">
       <div><h3>LVP floors</h3><ul><li><strong>Natural oak</strong>, 7 × 48 in planks</li><li><strong>Light oak</strong>, 9 × 60 in planks</li><li><strong>Weathered gray</strong>, 7 × 48 in planks</li><li><strong>Walnut</strong>, 7 × 48 in planks</li></ul></div>
       <div><h3>Porcelain tile floors</h3><ul><li><strong>Ivory stone</strong>, 24 × 48 in</li><li><strong>Vein cut taupe</strong>, 24 × 48 in</li><li><strong>Soft concrete</strong>, 24 × 48 in</li><li><strong>White marble look</strong>, 24 × 48 in</li></ul></div>
-      <div><h3>Cabinets and counters</h3><ul><li><strong>Cabinets:</strong> white, ivory, greige, sage, navy and graphite</li><li><strong>Quartz:</strong> white with gray vein, warm white with gold vein, soft gray and black</li></ul></div>
-      <div><h3>Backsplash</h3><ul><li><strong>Square</strong>, 4 × 4 in</li><li><strong>Subway</strong>, 3 × 6 in</li><li><strong>Stacked</strong>, 2 × 8 in</li><li><strong>Colors:</strong> white, ivory, sand, soft sage, muted blue and charcoal</li></ul></div>
+      <div><h3>Cabinets and counters</h3><ul><li><strong>Kitchen cabinets:</strong> white, ivory, greige, sage, navy and graphite</li><li><strong>Quartz:</strong> white with gray vein, warm white with gold vein, soft gray and black</li></ul></div>
+      <div><h3>Kitchen backsplash</h3><ul><li><strong>Square</strong>, 4 × 4 in</li><li><strong>Subway</strong>, 3 × 6 in</li><li><strong>Stacked</strong>, 2 × 8 in</li><li><strong>Colors:</strong> white, ivory, sand, soft sage, muted blue and charcoal</li></ul></div>
+      <div><h3>Shower walls</h3><ul><li><strong>Large porcelain</strong>, 24 × 48 in, in the four floor looks</li><li><strong>Stacked</strong>, 3 × 12 in glazed tile</li><li><strong>Square</strong>, 4 × 4 in glazed tile</li><li><strong>Glazed colors:</strong> white, ivory, sand, soft sage, muted blue and charcoal</li></ul></div>
+      <div><h3>Vanities</h3><ul><li><strong>Shaker</strong>, painted in six colors</li><li><strong>Flat floating</strong>, natural, smoked or dark oak</li><li><strong>Fluted floating</strong>, natural, smoked or dark oak</li></ul></div>
+      <div><h3>Metal</h3><ul><li><strong>Satin nickel</strong></li><li><strong>Brushed brass</strong></li><li><strong>Matte black</strong></li><li>For faucets, shower, mirror frames, lights and door pull</li></ul></div>
     </div>
   </div>
 </section>
@@ -197,7 +201,7 @@
 </footer>
 <!-- /a5:footer -->
 
-<script type="module" src="/scripts/design-studio.js?v=1"></script>
+<script type="module" src="/scripts/design-studio.js?v=2"></script>
 <script defer src="/scripts/call-bar.js"></script>
 </body>
 </html>

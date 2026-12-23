@@ -1,4 +1,4 @@
-/* Design studio: 3D kitchen on the left, finishes on the right. */
+/* Design studio: 3D rooms on the left, finishes on the right. */
 .ds * { min-width: 0; }
 .ds button { cursor: pointer; }
 .ds button:not(.a5-btn) { color: inherit; font-family: var(--a5-sans); }
@@ -15,10 +15,13 @@
 .wait p { margin: 0; font-weight: 700; } .wait progress { width: 220px; }
 .wait.done { opacity: 0; pointer-events: none; }
 .views { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.rooms { position: absolute; left: 16px; top: 16px; display: flex; border-radius: 13px; overflow: hidden; background: rgba(255, 255, 255, .94); }
+.rooms button { min-height: 48px; padding: 0 20px; border: 0; background: none; font-weight: 700; font-size: 16px; }
+.rooms button[aria-pressed=true] { background: var(--a5-ink); color: #FFFFFF; }
 .views button { flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: rgba(255, 255, 255, .94); font-weight: 700; font-size: 15px; }
 .views button[aria-pressed=true] { background: var(--a5-ink); color: #FFFFFF; }
 .panel { background: #FFFFFF; padding: 24px 24px 40px; border-left: 1px solid var(--a5-line); }
-.tabs { display: grid; grid-template-columns: repeat(4, auto); border: 1.5px solid #CFCAC0; border-radius: 13px; overflow: hidden; }
+.tabs { display: grid; grid-auto-flow: column; grid-auto-columns: auto; border: 1.5px solid #CFCAC0; border-radius: 13px; overflow: hidden; }
 .tabs button { min-height: 48px; padding: 0 6px; border: 0; background: none; font-weight: 700; font-size: 15px; }
 .tabs button + button { border-left: 1.5px solid #CFCAC0; }
 .kind { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
@@ -59,6 +62,7 @@
   .ds-hero-inner { grid-template-columns: minmax(0, 1fr); padding: 88px var(--a5-gutter) 28px; }
   .bench { grid-template-columns: minmax(0, 1fr); }
   .stage-wrap { z-index: 5; height: 44vh; height: 44svh; min-height: 270px; }
+  .rooms { left: 8px; top: 8px; } .rooms button { min-height: 44px; padding: 0 16px; font-size: 15px; }
   .views { left: 8px; right: 8px; bottom: 8px; } .views button { padding: 0 13px; font-size: 14px; }
   .panel { border-left: 0; padding: 16px 16px 36px; }
 }
