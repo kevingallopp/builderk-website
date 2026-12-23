@@ -25,7 +25,7 @@ const ldOfType = (page, type) => {
   return all[0];
 };
 const canonical = page => doc(page).querySelector('link[rel="canonical"]').href;
-const planPages = [1250, 1700, 1977, 2377, 2385].map(sq => `floor-plan-${sq}-sq-ft.html`);
+const planPages = [1250, 1700, 1850, 1977, 2377, 2385].map(sq => `floor-plan-${sq}-sq-ft.html`);
 const dataPages = ['faq.html', 'process.html', 'service-areas.html', 'floor-plans.html', 'financing.html', ...planPages];
 
 test('structured data on the FAQ, process, service area, plan and financing pages parses', () => {
@@ -135,10 +135,10 @@ test('floor plans page: the ItemList follows the plan cards in order', () => {
   // the grid also holds cards that lead to contact and the calculator; only the plan cards count
   const cards = [...doc('floor-plans.html').querySelectorAll('a.plan-card[href^="/floor-plan-"]')].map(a => SITE + a.getAttribute('href'));
   const list = ldOfType('floor-plans.html', 'ItemList');
-  assert.equal(cards.length, 5);
-  assert.equal(list.numberOfItems, 5);
+  assert.equal(cards.length, 6);
+  assert.equal(list.numberOfItems, 6);
   assert.deepEqual(list.itemListElement.map(i => i.url), cards);
-  assert.deepEqual(list.itemListElement.map(i => i.position), [1, 2, 3, 4, 5]);
+  assert.deepEqual(list.itemListElement.map(i => i.position), [1, 2, 3, 4, 5, 6]);
   for (const item of list.itemListElement) {
     const page = new URL(item.url).pathname.slice(1) + '.html';
     assert.equal(item.name, ldOfType(page, 'FloorPlan').name, page);

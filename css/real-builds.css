@@ -45,7 +45,24 @@
 .rb-chips button:hover { border-color: var(--a5-ink); }
 .rb-chips button[aria-pressed=true] { background: var(--a5-ink); border-color: var(--a5-ink); color: #FFFFFF; }
 
+/* ---------- a plan from the inside, and its room sizes ---------- */
+.rb-rooms-pics { display: grid; grid-template-columns: 7fr 5fr; gap: 16px; }
+.rb-rooms-pics img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #D9D5CC; }
+.rb-rooms-pics > img { height: auto; aspect-ratio: 16 / 9; }
+.rb-rooms-pics > div { position: relative; }
+.rb-rooms-pics > div > img { position: absolute; inset: 0; }
+.rb-sizes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(28px, 4vw, 64px); align-items: center; }
+.rb-sizes > img { display: block; width: 100%; height: auto; border-radius: 14px; background: #DCDBD8; }
+.rb-sizes-text { display: flex; flex-direction: column; gap: 18px; }
+.rb-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.35; color: var(--a5-body); }
+.rb-table th, .rb-table td { padding: 9px 0; border-bottom: 1px solid var(--a5-line); text-align: left; font-weight: 400; }
+.rb-table th { color: var(--a5-ink); font-weight: 700; }
+.rb-table td { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
 @media (max-width: 899px) {
+  .rb-rooms-pics, .rb-sizes { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .rb-rooms-pics > div > img { position: static; height: auto; aspect-ratio: 16 / 9; }
+  .rb-sizes { gap: 24px; }
   .rb-top { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .rb-top-text { display: contents; }
   .rb-pair { order: 1; margin-inline: calc(var(--a5-gutter) * -1); width: auto; border-radius: 0; aspect-ratio: 4 / 3; max-height: none; }
@@ -57,5 +74,7 @@
   .rb-lake > video, .rb-lake-text { grid-column: 1 / -1; }
   .rb-lake-text { order: -1; padding: 0 0 8px; }
   .rb-chips { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .rb-chips:has(> button:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rb-chips:has(> button:nth-child(3):last-child) button { padding: 0 6px; }
 }
 @media (prefers-reduced-motion: reduce) { .rb-pair.slide *, .rb-pair.slide::after { transition: none !important; } }

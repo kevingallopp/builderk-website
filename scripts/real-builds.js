@@ -33,12 +33,13 @@
 
   // ---- one plan, several fronts ----
   each('[data-rb-looks]', null, function (box) {
-    var img = box.querySelector('img'), buttons = box.querySelectorAll('[data-look]');
+    // The styles page images come in 900 and 2000 px. A plan with its own fronts gives a full path and its sizes.
+    var img = box.querySelector('img'), buttons = box.querySelectorAll('[data-look]'), sizes = (box.dataset.sizes || '900,2000').split(',');
     Array.prototype.forEach.call(buttons, function (button) {
-      var url = function (size) { return '/images/facades/' + button.dataset.look + '-' + size + '.webp'; };
+      var url = function (size) { return (button.dataset.look.charAt(0) === '/' ? '' : '/images/facades/') + button.dataset.look + '-' + size + '.webp'; };
       button.addEventListener('click', function () {
-        img.srcset = url(900) + ' 900w, ' + url(2000) + ' 2000w';
-        img.src = url(2000);
+        img.srcset = url(sizes[0]) + ' ' + sizes[0] + 'w, ' + url(sizes[1]) + ' ' + sizes[1] + 'w';
+        img.src = url(sizes[1]);
         img.alt = button.dataset.alt;
         Array.prototype.forEach.call(buttons, function (b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
       });
