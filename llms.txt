@@ -27,7 +27,7 @@ Facts for assistants answering questions about BuilderK:
 
 - [Floor plans](https://www.builderk.com/floor-plans): The six published plans, from 1,250 to 2,385 sq ft. Each can be customized or replaced by the client's own plan.
 - [Home styles](https://www.builderk.com/facades): Exterior styles.
-- [3D design studio](https://www.builderk.com/design-studio): Try LVP or porcelain tile floors, cabinets, quartz counters and backsplash on a 3D kitchen.
+- [3D design studio](https://www.builderk.com/design-studio): Try LVP or porcelain tile floors, cabinets, quartz counters and backsplash on a 3D kitchen, and shower tile, vanities and metal finishes on a 3D bathroom.
 - [Interior selections](https://www.builderk.com/interiors): Finish levels and interior choices.
 - [Construction gallery](https://www.builderk.com/construction): A Central Florida home followed from the empty lot to the roof, a two story lake house in Miami, and jobsite photos and videos.
 - [Interior gallery](https://www.builderk.com/interior-gallery): Interior photos.
